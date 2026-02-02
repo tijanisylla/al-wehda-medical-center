@@ -65,17 +65,11 @@ export const Navbar = () => {
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3" data-testid="logo-link">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#0E7490] to-[#0EA5E9] flex items-center justify-center">
-                <span className="text-white font-bold text-lg">AW</span>
-              </div>
-              <div className="hidden sm:block">
-                <h1 className="font-bold text-[#0F172A] text-lg leading-tight">
-                  {language === 'en' ? 'Al Wehda' : 'الوحدة'}
-                </h1>
-                <p className="text-xs text-[#64748B]">
-                  {language === 'en' ? 'Medical Center' : 'المركز الطبي'}
-                </p>
-              </div>
+              <img 
+                src="https://al-wehda.com/wp-content/uploads/2025/08/Artboard-1-copy@72x-8.png" 
+                alt="Al Wehda Medical Center"
+                className="h-12 w-auto"
+              />
             </Link>
 
             {/* Desktop Navigation */}
@@ -133,12 +127,11 @@ export const Navbar = () => {
                   <div className="flex flex-col h-full">
                     <div className="flex items-center justify-between mb-8">
                       <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#0E7490] to-[#0EA5E9] flex items-center justify-center">
-                          <span className="text-white font-bold">AW</span>
-                        </div>
-                        <span className="font-bold text-[#0F172A]">
-                          {language === 'en' ? 'Al Wehda' : 'الوحدة'}
-                        </span>
+                        <img 
+                          src="https://al-wehda.com/wp-content/uploads/2025/08/Artboard-1-copy@72x-8.png" 
+                          alt="Al Wehda"
+                          className="h-10 w-auto"
+                        />
                       </div>
                     </div>
 
