@@ -371,7 +371,7 @@ async def get_doctors_by_service(service_id: str):
     return {"doctors": doctors}
 
 # Appointment Routes
-@api_router.post("/appointments", response_model=Appointment)
+@api_router.post("/appointments", response_model=Appointment, status_code=201)
 async def create_appointment(input: AppointmentCreate):
     appointment_dict = input.model_dump()
     appointment_obj = Appointment(**appointment_dict)
@@ -396,7 +396,7 @@ async def get_appointment(appointment_id: str):
     return appointment
 
 # Contact Routes
-@api_router.post("/contact", response_model=Contact)
+@api_router.post("/contact", response_model=Contact, status_code=201)
 async def create_contact(input: ContactCreate):
     contact_dict = input.model_dump()
     contact_obj = Contact(**contact_dict)
