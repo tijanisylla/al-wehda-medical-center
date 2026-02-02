@@ -32,13 +32,11 @@ export const Footer = () => {
           {/* About Column */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#0E7490] to-[#0EA5E9] flex items-center justify-center">
-                <span className="text-white font-bold text-lg">AW</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-lg">{language === 'en' ? 'Al Wehda' : 'الوحدة'}</h3>
-                <p className="text-sm text-white/60">{language === 'en' ? 'Medical Center' : 'المركز الطبي'}</p>
-              </div>
+              <img 
+                src="https://al-wehda.com/wp-content/uploads/2021/10/Artboard-4@72x-8.png" 
+                alt="Al Wehda Medical Center"
+                className="h-14 w-auto brightness-0 invert"
+              />
             </div>
             <p className="text-white/70 text-sm leading-relaxed mb-6">
               {t('footer.description')}
